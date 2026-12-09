@@ -1,0 +1,17 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+
+# Local & Secret Env (KHÔNG đẩy API Key lên Git)
+*.local
+.env
+.env.*
+!.env.example
+
+# Heavy raw materials (PDF / Audio)
+raw_materials/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

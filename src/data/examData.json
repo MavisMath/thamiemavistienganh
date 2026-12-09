@@ -1,0 +1,190 @@
+{
+  "ielts": [
+    {
+      "id": "sim-ielts-1",
+      "title": "IELTS Reading — The Rise of Vertical Farming",
+      "durationSeconds": 600,
+      "type": "Reading",
+      "paragraphs": [
+        "Vertical farming, the practice of growing crops in vertically stacked layers indoors, has emerged as a promising response to urban food insecurity. Unlike conventional agriculture, which depends heavily on unpredictable weather and vast tracts of arable land, indoor farms regulate light, humidity, and nutrients with computer-aided precision.",
+        "Critics often point out that artificial LED lighting consumes substantial amounts of electricity, driving up operational expenses. However, recent breakthroughs in solar microgrids and energy-efficient diodes have narrowed this cost gap. In fact, a 2024 pilot project in Singapore demonstrated that leafy greens grown indoors used 95 percent less water than open-field equivalents.",
+        "Despite these environmental advantages, vertical farms are not yet suitable for every crop. Staple grains such as wheat, rice, and maize require immense spatial volume and intense light, making indoor cultivation economically unviable at present. Consequently, agricultural economists view vertical farming as a complement to traditional farming rather than a complete replacement."
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "1. Vertical farming relies heavily on natural seasonal weather patterns to regulate crop growth.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "answer": "FALSE",
+          "trapReason": "Bẫy đối lập (Opposite Trap): Bài đọc nói 'Unlike conventional agriculture, which depends heavily on unpredictable weather...', còn vertical farming tự điều chỉnh ánh sáng, độ ẩm trong nhà.",
+          "answerExcerpt": "Unlike conventional agriculture, which depends heavily on unpredictable weather, indoor farms regulate light, humidity, and nutrients with precision."
+        },
+        {
+          "id": "q2",
+          "prompt": "2. According to the Singapore pilot project, indoor leafy greens required significantly less water than outdoor crops.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "answer": "TRUE",
+          "trapReason": "Paraphrase kinh điển: 'significantly less water' khớp với '95 percent less water' và 'outdoor crops' khớp với 'open-field equivalents'.",
+          "answerExcerpt": "A pilot project in Singapore demonstrated that leafy greens grown indoors used 95 percent less water than open-field equivalents."
+        },
+        {
+          "id": "q3",
+          "prompt": "3. Singapore plans to replace all traditional farms with vertical farms by 2030.",
+          "options": ["TRUE", "FALSE", "NOT GIVEN"],
+          "answer": "NOT GIVEN",
+          "trapReason": "Bẫy suy diễn (Not Given Trap): Bài chỉ nhắc đến dự án thử nghiệm năm 2024 tại Singapore, hoàn toàn không đề cập kế hoạch thay thế vào năm 2030.",
+          "answerExcerpt": "Agricultural economists view vertical farming as a complement to traditional farming rather than a complete replacement."
+        },
+        {
+          "id": "q4",
+          "prompt": "4. Why are staple grains like wheat currently unsuitable for vertical farming?",
+          "options": [
+            "A. Consumers prefer buying grains from outdoor markets",
+            "B. They demand too much space and high light intensity",
+            "C. LED lights damage grain seeds during germination"
+          ],
+          "answer": "B. They demand too much space and high light intensity",
+          "trapReason": "Đọc kỹ câu có từ khóa 'Staple grains': 'require immense spatial volume and intense light, making indoor cultivation economically unviable'.",
+          "answerExcerpt": "Staple grains such as wheat, rice, and maize require immense spatial volume and intense light, making indoor cultivation economically unviable at present."
+        }
+      ]
+    },
+    {
+      "id": "sim-ielts-cam3-listening",
+      "title": "Cambridge IELTS 3 — Listening S4: Chronic Back Pain",
+      "durationSeconds": 480,
+      "type": "Listening",
+      "paragraphs": [
+        "Today's Health Counsel is presented by Paula Clayburg, chief counsellor at Liverpool's famous pain clinic, The Wilton Clinic. Bad backs are one of the most common health problems today, affecting people in all walks of life. The most recent figures show that about a quarter of a million people are incapacitated with back pain every day.",
+        "The majority of our patients at the clinic tend to be women. They are especially vulnerable because of pregnancy, but also because of osteoporosis, which I personally believe to be the major cause of problems for women. Bed rest, giving up exercise and pain killers are traditional responses to back pain, but although there are many excellent drugs on the market, at our clinic we are beginning to realise the unique benefits of relaxation therapy. Other specialists make a strong case for certain types of exercise, but in our experience they are easily mishandled.",
+        "The second mistake we often make when stricken with extreme back pain is to go to bed and stay there. Although at the clinic we recognise that a short rest in bed can be helpful, up to two days, any longer makes our back muscles become weaker and unable to hold up our spine. Also, studies have shown that just one hour sitting in a slouched position can strain ligaments in the back. It can be useful to get special orthopaedic chairs, but remember the most important improvement should be in our posture."
+      ],
+      "questions": [
+        {
+          "id": "lq1",
+          "prompt": "1. According to the speaker, what is the MAIN cause of back pain in women?",
+          "options": ["A. Pregnancy", "B. Osteoporosis", "C. Lack of exercise"],
+          "answer": "B. Osteoporosis",
+          "trapReason": "Bẫy quay xe (Distractor Trap): Người nói nhắc 'pregnancy' trước, nhưng ngay sau đó nhấn mạnh 'osteoporosis, which I personally believe to be the major cause'.",
+          "answerExcerpt": "They are especially vulnerable because of pregnancy, but also because of osteoporosis, which I personally believe to be the major cause of problems for women."
+        },
+        {
+          "id": "lq2",
+          "prompt": "2. As treatment for back pain, the Clinic mainly recommends:",
+          "options": ["A. Pain killers", "B. Relaxation therapy", "C. Exercise routines"],
+          "answer": "B. Relaxation therapy",
+          "trapReason": "Bẫy đối lập 'although / but': Người nói thừa nhận có nhiều thuốc tốt và chuyên gia khác khuyên tập thể dục, nhưng chốt lại phòng khám của họ chọn 'relaxation therapy'.",
+          "answerExcerpt": "Although there are many excellent drugs on the market, at our clinic we are beginning to realise the unique benefits of relaxation therapy."
+        },
+        {
+          "id": "lq3",
+          "prompt": "3. Bed rest is advised:",
+          "options": [
+            "A. For a maximum of two days",
+            "B. For extreme pain only",
+            "C. For pain lasting more than two days"
+          ],
+          "answer": "A. For a maximum of two days",
+          "trapReason": "Bẫy con số giới hạn: 'up to two days' = tối đa 2 ngày; lâu hơn ('any longer') sẽ làm cơ lưng yếu đi.",
+          "answerExcerpt": "Although at the clinic we recognise that a short rest in bed can be helpful, up to two days, any longer makes our back muscles become weaker."
+        }
+      ]
+    }
+  ],
+  "vstep": [
+    {
+      "id": "sim-vstep-1",
+      "title": "VSTEP Reading (B2–C1) — Remote Work Culture",
+      "durationSeconds": 600,
+      "type": "Reading",
+      "paragraphs": [
+        "Over the past five years, remote work has shifted from a temporary emergency measure to a permanent fixture of corporate life. Many employees report higher job satisfaction because eliminating the daily commute frees up hours for family and personal health.",
+        "Nevertheless, managers remain concerned about spontaneous collaboration and company culture. When teams interact solely through scheduled video calls, casual brainstorming sessions become rare, and junior staff may feel isolated without immediate mentorship.",
+        "To strike a balance, numerous organizations have adopted a hybrid model, requiring staff to attend the office two or three days a week. Research indicates that this compromise preserves team cohesion while still offering the autonomy workers value."
+      ],
+      "questions": [
+        {
+          "id": "vq1",
+          "prompt": "1. What is mentioned as a key benefit of remote work for employees?",
+          "options": [
+            "A. Higher monthly salaries",
+            "B. Extra time saved from not commuting",
+            "C. More frequent promotions"
+          ],
+          "answer": "B. Extra time saved from not commuting",
+          "trapReason": "Bẫy suy đoán thông thường: Bài chỉ nói 'eliminating the daily commute frees up hours for family and personal health', không nhắc đến lương hay thăng chức.",
+          "answerExcerpt": "Many employees report higher job satisfaction because eliminating the daily commute frees up hours for family and personal health."
+        },
+        {
+          "id": "vq2",
+          "prompt": "2. Who is especially at risk of feeling isolated in a fully remote environment?",
+          "options": [
+            "A. Senior executives",
+            "B. Junior staff",
+            "C. IT support teams"
+          ],
+          "answer": "B. Junior staff",
+          "trapReason": "Từ khóa 'feel isolated' nằm ngay cạnh 'junior staff without immediate mentorship'.",
+          "answerExcerpt": "When teams interact solely through scheduled video calls, junior staff may feel isolated without immediate mentorship."
+        },
+        {
+          "id": "vq3",
+          "prompt": "3. Why do many companies prefer the hybrid model?",
+          "options": [
+            "A. It completely eliminates office rent costs",
+            "B. It balances team bonding with employee autonomy",
+            "C. It forces employees to work longer hours"
+          ],
+          "answer": "B. It balances team bonding with employee autonomy",
+          "trapReason": "Paraphrase: 'preserves team cohesion' = 'team bonding', 'autonomy' giữ nguyên.",
+          "answerExcerpt": "Research indicates that this compromise preserves team cohesion while still offering the autonomy workers value."
+        }
+      ]
+    },
+    {
+      "id": "sim-vstep-listening-1",
+      "title": "VSTEP Listening (B2) — University Library Orientation",
+      "durationSeconds": 420,
+      "type": "Listening",
+      "paragraphs": [
+        "Good morning everyone, and welcome to the Central University Library orientation. Before we tour the reading rooms, let me clarify a few schedule changes for this semester. Previously, the main hall closed at 8 p.m. on weekdays, but starting this Monday we have extended our hours until 10 p.m. to support students preparing for midterms.",
+        "Regarding borrowing privileges, undergraduate students used to be limited to five books at a time. Thanks to our expanded catalog, you may now borrow up to eight books for two weeks. Please note that while regular library membership is completely free, there is a small deposit of five dollars only if you wish to reserve a private multimedia booth.",
+        "Finally, our Academic Writing Workshop was originally scheduled for Room 204 on the second floor. Because of air-conditioning maintenance, it has been moved to Seminar Room B on the third floor. Please bring your student ID card rather than a paper receipt to check in."
+      ],
+      "questions": [
+        {
+          "id": "vlq1",
+          "prompt": "1. What time does the main library hall close on weekdays this semester?",
+          "options": ["A. 8:00 p.m.", "B. 9:00 p.m.", "C. 10:00 p.m."],
+          "answer": "C. 10:00 p.m.",
+          "trapReason": "Bẫy thông tin cũ (Previously... but starting this Monday): 8 p.m. là giờ đóng cửa cũ, giờ mới kéo dài đến 10 p.m.",
+          "answerExcerpt": "Previously, the main hall closed at 8 p.m. on weekdays, but starting this Monday we have extended our hours until 10 p.m."
+        },
+        {
+          "id": "vlq2",
+          "prompt": "2. When do students have to pay a five-dollar deposit?",
+          "options": [
+            "A. To register for regular library membership",
+            "B. To reserve a private multimedia booth",
+            "C. To borrow more than five books"
+          ],
+          "answer": "B. To reserve a private multimedia booth",
+          "trapReason": "Bẫy điều kiện 'only if': Thẻ thư viện thường miễn phí ('completely free'), chỉ đóng 5 đô nếu đặt phòng multimedia riêng.",
+          "answerExcerpt": "While regular library membership is completely free, there is a small deposit of five dollars only if you wish to reserve a private multimedia booth."
+        },
+        {
+          "id": "vlq3",
+          "prompt": "3. Where will the Academic Writing Workshop take place?",
+          "options": [
+            "A. Room 204 on the second floor",
+            "B. The main reading hall",
+            "C. Seminar Room B on the third floor"
+          ],
+          "answer": "C. Seminar Room B on the third floor",
+          "trapReason": "Bẫy đổi địa điểm ('originally scheduled... has been moved to'): Room 204 là phòng cũ đang sửa điều hòa.",
+          "answerExcerpt": "Because of air-conditioning maintenance, it has been moved to Seminar Room B on the third floor."
+        }
+      ]
+    }
+  ]
+}

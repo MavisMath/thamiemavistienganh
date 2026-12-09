@@ -1,0 +1,96 @@
+{
+  "ielts": [
+    {
+      "id": "para-1",
+      "category": "IELTS Writing & Speaking Paraphrase",
+      "b1": "Many people think that cars cause a lot of air pollution in big cities.",
+      "target": "A significant proportion of the population believes that private vehicles contribute substantially to urban air pollution.",
+      "hintKeywords": ["significant proportion", "private vehicles", "contribute substantially", "urban air pollution"],
+      "tip": "Đổi 'Many people' -> 'A significant proportion of the population', 'cars' -> 'private vehicles', 'big cities' -> 'urban'."
+    },
+    {
+      "id": "para-2",
+      "category": "IELTS Writing Task 2",
+      "b1": "The government should spend more money on public schools.",
+      "target": "Authorities ought to allocate greater financial resources to state-funded educational institutions.",
+      "hintKeywords": ["allocate", "financial resources", "state-funded", "educational institutions"],
+      "tip": "Thay 'spend more money' bằng cụm Band 7.5: 'allocate greater financial resources to'."
+    },
+    {
+      "id": "para-3",
+      "category": "IELTS Nominalization",
+      "b1": "Using smartphones too much can make teenagers sleep badly.",
+      "target": "Excessive smartphone usage can adversely affect the sleep quality of adolescents.",
+      "hintKeywords": ["Excessive", "adversely affect", "sleep quality", "adolescents"],
+      "tip": "Dùng danh từ hóa (Nominalization): 'Excessive usage', 'adolescents' thay cho 'teenagers'."
+    },
+    {
+      "id": "para-4",
+      "category": "IELTS Reading Synonym",
+      "b1": "Climate change is a very big danger to animals in the Arctic.",
+      "target": "Climate change poses a direct threat to wildlife inhabiting the Arctic region.",
+      "hintKeywords": ["poses a direct threat", "wildlife", "inhabiting"],
+      "tip": "Cụm 'pose a direct threat to' và 'inhabit' xuất hiện dày đặc trong Cambridge IELTS Reading."
+    },
+    {
+      "id": "para-5",
+      "category": "IELTS Cause & Effect",
+      "b1": "Working too many hours makes office workers very stressed.",
+      "target": "Prolonged working hours frequently lead to chronic stress among corporate employees.",
+      "hintKeywords": ["Prolonged", "frequently lead to", "chronic stress", "corporate employees"],
+      "tip": "Thay 'too many hours' bằng 'Prolonged working hours', 'very stressed' bằng 'chronic stress'."
+    }
+  ],
+  "vstep": [
+    {
+      "id": "tpl-1",
+      "category": "VSTEP Writing — Mở bài thư trang trọng",
+      "b1": "Mở bài thư xin lỗi / phàn nàn lịch sự",
+      "cloze": "I am writing to ___ my ___ regarding the service I recently experienced at your establishment.",
+      "blanks": ["express", "dissatisfaction"],
+      "target": "I am writing to express my dissatisfaction regarding the service I recently experienced at your establishment.",
+      "hintKeywords": ["express", "dissatisfaction", "regarding"],
+      "tip": "Khung xương vàng cho thư phàn nàn VSTEP B2–C1: luôn mở đầu bằng 'I am writing to express my...'."
+    },
+    {
+      "id": "tpl-2",
+      "category": "VSTEP Writing — Mở bài thư thân mật",
+      "b1": "Mở bài thư viết cho bạn bè lâu ngày không gặp",
+      "cloze": "It was so ___ to hear from you! I hope this email ___ you in good health.",
+      "blanks": ["wonderful", "finds"],
+      "target": "It was so wonderful to hear from you! I hope this email finds you in good health.",
+      "hintKeywords": ["wonderful", "hear from you", "finds you in good health"],
+      "tip": "Cụm 'I hope this email finds you in good health' tự nhiên, ăn điểm văn phong thư thân mật."
+    },
+    {
+      "id": "tpl-3",
+      "category": "VSTEP Speaking Part 2 — Chốt phương án",
+      "b1": "Chọn 1 trong 3 phương án và bác bỏ 2 phương án còn lại",
+      "cloze": "Taking everything into ___, I strongly believe that the first option is the most ___ solution.",
+      "blanks": ["account", "practical"],
+      "target": "Taking everything into account, I strongly believe that the first option is the most practical solution.",
+      "hintKeywords": ["Taking everything into account", "strongly believe", "most practical solution"],
+      "tip": "Dùng 'Taking everything into account' để chốt phương án Part 2 cực mượt, ăn điểm Coherence."
+    },
+    {
+      "id": "tpl-4",
+      "category": "VSTEP Speaking Part 3 — Nối ý Mindmap",
+      "b1": "Chuyển sang ý thứ 2 trong sơ đồ tư duy",
+      "cloze": "Another crucial ___ worth ___ is how this trend positively influences young people's lifestyles.",
+      "blanks": ["aspect", "considering"],
+      "target": "Another crucial aspect worth considering is how this trend positively influences young people's lifestyles.",
+      "hintKeywords": ["crucial aspect", "worth considering", "positively influences"],
+      "tip": "Thay vì chỉ nói 'Secondly...', hãy dùng 'Another crucial aspect worth considering is...'."
+    },
+    {
+      "id": "tpl-5",
+      "category": "VSTEP Writing — Kết bài thư trang trọng",
+      "b1": "Kết thư đề nghị phản hồi sớm",
+      "cloze": "I look forward to ___ from you at your earliest ___. Yours faithfully,",
+      "blanks": ["hearing", "convenience"],
+      "target": "I look forward to hearing from you at your earliest convenience.",
+      "hintKeywords": ["look forward to hearing", "earliest convenience"],
+      "tip": "Nhớ sau 'look forward to' luôn là V-ing ('hearing'), kết hợp 'at your earliest convenience' chuẩn C1."
+    }
+  ]
+}

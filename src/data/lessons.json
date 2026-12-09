@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ielts-env-1",
+    "track": "IELTS",
+    "level": "Band 7.0+",
+    "unit": "Unit 1: Environment",
+    "title": "Urban Heat Islands & Green Roofs",
+    "source": "Cambridge IELTS Academic Reading Style",
+    "sentences": [
+      {
+        "text": "Rapid urbanization / has significantly elevated temperatures / in densely populated city centers.",
+        "vi": "Quá trình đô thị hóa nhanh chóng đã làm tăng nhiệt độ đáng kể ở các trung tâm thành phố đông dân.",
+        "keywords": ["Rapid urbanization", "significantly elevated", "densely populated"],
+        "vocab": {
+          "urbanization": { "ipa": "/ˌɜːbənaɪˈzeɪʃən/", "vi": "quá trình đô thị hóa" },
+          "elevated": { "ipa": "/ˈelɪveɪtɪd/", "vi": "làm tăng cao" },
+          "densely": { "ipa": "/ˈdensli/", "vi": "một cách dày đặc, đông đúc" }
+        }
+      },
+      {
+        "text": "To mitigate this effect, / municipal authorities are increasingly investing / in vertical gardens and green roofs.",
+        "vi": "Để giảm thiểu tác động này, chính quyền đô thị ngày càng đầu tư vào vườn thẳng đứng và mái nhà xanh.",
+        "keywords": ["mitigate", "municipal authorities", "vertical gardens"],
+        "vocab": {
+          "mitigate": { "ipa": "/ˈmɪtɪɡeɪt/", "vi": "giảm thiểu, làm dịu bớt" },
+          "municipal": { "ipa": "/mjuːˈnɪsɪpəl/", "vi": "thuộc chính quyền thành phố" }
+        }
+      },
+      {
+        "text": "Not only do these vegetated surfaces / absorb solar radiation, / but they also improve local air quality.",
+        "vi": "Những bề mặt phủ cây xanh này không chỉ hấp thụ bức xạ mặt trời mà còn cải thiện chất lượng không khí địa phương.",
+        "keywords": ["vegetated surfaces", "solar radiation", "air quality"],
+        "vocab": {
+          "vegetated": { "ipa": "/ˈvedʒɪteɪtɪd/", "vi": "được phủ thảm thực vật" },
+          "radiation": { "ipa": "/ˌreɪdiˈeɪʃən/", "vi": "bức xạ" }
+        }
+      },
+      {
+        "text": "However, / the initial installation cost / remains a major deterrent / for private property developers.",
+        "vi": "Tuy nhiên, chi phí lắp đặt ban đầu vẫn là một rào cản lớn đối với các nhà phát triển bất động sản tư nhân.",
+        "keywords": ["initial installation", "major deterrent", "property developers"],
+        "vocab": {
+          "deterrent": { "ipa": "/dɪˈterənt/", "vi": "yếu tố cản trở, rào cản" },
+          "developers": { "ipa": "/dɪˈveləpərz/", "vi": "nhà phát triển dự án" }
+        }
+      },
+      {
+        "text": "In the long run, / government subsidies could accelerate / the widespread adoption of sustainable architecture.",
+        "vi": "Về lâu dài, trợ cấp từ chính phủ có thể thúc đẩy việc áp dụng rộng rãi kiến trúc bền vững.",
+        "keywords": ["In the long run", "subsidies", "widespread adoption"],
+        "vocab": {
+          "subsidies": { "ipa": "/ˈsʌbsədiz/", "vi": "tiền trợ cấp" },
+          "accelerate": { "ipa": "/əkˈseləreɪt/", "vi": "thúc đẩy nhanh" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ielts-tech-2",
+    "track": "IELTS",
+    "level": "Band 7.5+",
+    "unit": "Unit 2: AI & Work",
+    "title": "Automation & The Future Workforce",
+    "source": "IELTS Speaking Part 3 & Reading",
+    "sentences": [
+      {
+        "text": "Artificial intelligence is transforming / traditional industries / at an unprecedented pace.",
+        "vi": "Trí tuệ nhân tạo đang chuyển đổi các ngành công nghiệp truyền thống với tốc độ chưa từng có.",
+        "keywords": ["transforming", "traditional industries", "unprecedented pace"],
+        "vocab": {
+          "unprecedented": { "ipa": "/ʌnˈpresɪdentɪd/", "vi": "chưa từng có tiền lệ" }
+        }
+      },
+      {
+        "text": "While repetitive manual tasks / are increasingly automated, / demand for creative problem-solving continues to grow.",
+        "vi": "Trong khi các công việc chân tay lặp lại ngày càng được tự động hóa, nhu cầu giải quyết vấn đề sáng tạo vẫn tăng.",
+        "keywords": ["repetitive manual", "automated", "creative problem-solving"],
+        "vocab": {
+          "repetitive": { "ipa": "/rɪˈpetətɪv/", "vi": "lặp đi lặp lại" }
+        }
+      },
+      {
+        "text": "Consequently, / lifelong learning has become indispensable / for employees hoping to remain competitive.",
+        "vi": "Do đó, việc học tập suốt đời đã trở nên không thể thiếu đối với nhân viên muốn duy trì khả năng cạnh tranh.",
+        "keywords": ["Consequently", "lifelong learning", "indispensable"],
+        "vocab": {
+          "indispensable": { "ipa": "/ˌɪndɪˈspensəbəl/", "vi": "không thể thiếu" }
+        }
+      },
+      {
+        "text": "Universities should therefore revise / their outdated curricula / to prioritize digital literacy and adaptability.",
+        "vi": "Vì vậy, các trường đại học nên sửa đổi chương trình giảng dạy lỗi thời để ưu tiên năng lực số và khả năng thích ứng.",
+        "keywords": ["outdated curricula", "digital literacy", "adaptability"],
+        "vocab": {
+          "curricula": { "ipa": "/kəˈrɪkjələ/", "vi": "chương trình giảng dạy (số nhiều)" },
+          "adaptability": { "ipa": "/əˌdæptəˈbɪləti/", "vi": "khả năng thích ứng" }
+        }
+      },
+      {
+        "text": "Ultimately, / technology works best / when it augments human judgment / rather than replacing it entirely.",
+        "vi": "Cuối cùng, công nghệ phát huy tốt nhất khi nó hỗ trợ phán đoán của con người thay vì thay thế hoàn toàn.",
+        "keywords": ["augments", "human judgment", "replacing it entirely"],
+        "vocab": {
+          "augments": { "ipa": "/ɔːɡˈments/", "vi": "tăng cường, bổ trợ" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ielts-edu-3",
+    "track": "IELTS",
+    "level": "Band 6.5+",
+    "unit": "Unit 3: Education",
+    "title": "Experiential Learning Beyond Textbooks",
+    "source": "IELTS Speaking Part 2 Model",
+    "sentences": [
+      {
+        "text": "Hands-on experience / often leaves a far deeper impression / than memorizing abstract theories.",
+        "vi": "Trải nghiệm thực tế thường để lại ấn tượng sâu sắc hơn nhiều so với việc học thuộc lý thuyết trừu tượng.",
+        "keywords": ["Hands-on experience", "deeper impression", "abstract theories"],
+        "vocab": {
+          "memorizing": { "ipa": "/ˈmeməraɪzɪŋ/", "vi": "ghi nhớ, học thuộc" },
+          "abstract": { "ipa": "/ˈæbstrækt/", "vi": "trừu tượng" }
+        }
+      },
+      {
+        "text": "When students participate in field trips, / they can connect classroom concepts / to real-world situations.",
+        "vi": "Khi học sinh tham gia dã ngoại, các em có thể kết nối khái niệm trên lớp với tình huống thực tế.",
+        "keywords": ["field trips", "classroom concepts", "real-world situations"],
+        "vocab": {}
+      },
+      {
+        "text": "This active engagement / not only boosts motivation / but also nurtures critical thinking skills.",
+        "vi": "Sự tham gia chủ động này không chỉ thúc đẩy động lực mà còn nuôi dưỡng kỹ năng tư duy phản biện.",
+        "keywords": ["active engagement", "boosts motivation", "critical thinking"],
+        "vocab": {
+          "nurtures": { "ipa": "/ˈnɜːtʃərz/", "vi": "nuôi dưỡng" }
+        }
+      },
+      {
+        "text": "Admittedly, / organizing outdoor activities / requires careful supervision / and additional funding.",
+        "vi": "Phải thừa nhận rằng việc tổ chức hoạt động ngoài trời đòi hỏi sự giám sát kỹ lưỡng và kinh phí bổ sung.",
+        "keywords": ["Admittedly", "careful supervision", "additional funding"],
+        "vocab": {
+          "supervision": { "ipa": "/ˌsuːpəˈvɪʒən/", "vi": "sự giám sát" }
+        }
+      },
+      {
+        "text": "Nevertheless, / the long-term educational benefits / clearly outweigh those logistical challenges.",
+        "vi": "Tuy nhiên, lợi ích giáo dục lâu dài rõ ràng vượt trội hơn những thách thức về mặt tổ chức đó.",
+        "keywords": ["Nevertheless", "clearly outweigh", "logistical challenges"],
+        "vocab": {
+          "outweigh": { "ipa": "/ˌaʊtˈweɪ/", "vi": "vượt trội hơn, nặng ký hơn" },
+          "logistical": { "ipa": "/ləˈdʒɪstɪkəl/", "vi": "thuộc về hậu cần, tổ chức" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vstep-part1-1",
+    "track": "VSTEP",
+    "level": "B2",
+    "unit": "Unit 1: Social Interaction",
+    "title": "Daily Routine & Work-Life Balance",
+    "source": "VSTEP Speaking Part 1 Framework",
+    "sentences": [
+      {
+        "text": "To be honest, / my weekdays are quite hectic / because I have to juggle / both my studies and part-time work.",
+        "vi": "Thành thật mà nói, các ngày trong tuần của tôi khá bận rộn vì phải xoay xở cả việc học lẫn làm thêm.",
+        "keywords": ["To be honest", "quite hectic", "juggle"],
+        "vocab": {
+          "hectic": { "ipa": "/ˈhektɪk/", "vi": "bận rộn, cuống cuồng" },
+          "juggle": { "ipa": "/ˈdʒʌɡəl/", "vi": "xoay xở nhiều việc cùng lúc" }
+        }
+      },
+      {
+        "text": "In the evenings, / I usually unwind / by listening to podcasts / or going for a brisk walk.",
+        "vi": "Vào buổi tối, tôi thường thư giãn bằng cách nghe podcast hoặc đi bộ nhanh.",
+        "keywords": ["unwind", "brisk walk"],
+        "vocab": {
+          "unwind": { "ipa": "/ʌnˈwaɪnd/", "vi": "thư giãn, xả hơi" },
+          "brisk": { "ipa": "/brɪsk/", "vi": "nhanh nhẹn, hoạt bát" }
+        }
+      },
+      {
+        "text": "Maintaining a healthy routine / helps me stay energized / and avoid burnout before exams.",
+        "vi": "Duy trì thói quen lành mạnh giúp tôi giữ năng lượng và tránh kiệt sức trước kỳ thi.",
+        "keywords": ["healthy routine", "stay energized", "avoid burnout"],
+        "vocab": {
+          "burnout": { "ipa": "/ˈbɜːnaʊt/", "vi": "sự kiệt sức" }
+        }
+      },
+      {
+        "text": "On weekends, / I prefer hanging out with close friends / at a quiet coffee shop.",
+        "vi": "Vào cuối tuần, tôi thích tụ tập cùng bạn thân ở một quán cà phê yên tĩnh.",
+        "keywords": ["hanging out", "close friends"],
+        "vocab": {}
+      },
+      {
+        "text": "Overall, / having a clear schedule / allows me to enjoy life / without falling behind on deadlines.",
+        "vi": "Nhìn chung, có thời gian biểu rõ ràng giúp tôi tận hưởng cuộc sống mà không bị trễ hạn.",
+        "keywords": ["Overall", "falling behind on deadlines"],
+        "vocab": {}
+      }
+    ]
+  },
+  {
+    "id": "vstep-part2-2",
+    "track": "VSTEP",
+    "level": "B2–C1",
+    "unit": "Unit 2: Solution Discussion",
+    "title": "Choosing a Weekend Activity (3 Options)",
+    "source": "VSTEP Speaking Part 2 Template",
+    "sentences": [
+      {
+        "text": "In this situation, / there are three options to consider, / and I believe going camping / is the most suitable choice.",
+        "vi": "Trong tình huống này có 3 lựa chọn để cân nhắc, và tôi tin đi cắm trại là phương án phù hợp nhất.",
+        "keywords": ["options to consider", "most suitable choice"],
+        "vocab": {}
+      },
+      {
+        "text": "First of all, / spending time in nature / helps everyone recharge their batteries / after a stressful week.",
+        "vi": "Trước hết, dành thời gian giữa thiên nhiên giúp mọi người nạp lại năng lượng sau một tuần căng thẳng.",
+        "keywords": ["First of all", "recharge their batteries"],
+        "vocab": {}
+      },
+      {
+        "text": "Secondly, / team-building games around a campfire / can strengthen the bond / among all members.",
+        "vi": "Thứ hai, các trò chơi tập thể quanh lửa trại có thể thắt chặt tình cảm giữa các thành viên.",
+        "keywords": ["Secondly", "strengthen the bond"],
+        "vocab": {
+          "strengthen": { "ipa": "/ˈstreŋθən/", "vi": "củng cố, thắt chặt" }
+        }
+      },
+      {
+        "text": "Although staying at a hotel is comfortable, / it tends to be quite pricey / and lacks outdoor excitement.",
+        "vi": "Mặc dù ở khách sạn rất tiện nghi, nhưng nó khá đắt đỏ và thiếu sự hào hứng ngoài trời.",
+        "keywords": ["quite pricey", "lacks outdoor excitement"],
+        "vocab": {
+          "pricey": { "ipa": "/ˈpraɪsi/", "vi": "đắt đỏ" }
+        }
+      },
+      {
+        "text": "For these reasons, / I am convinced that / a camping trip is by far the best decision.",
+        "vi": "Vì những lý do này, tôi tin chắc rằng chuyến đi cắm trại là quyết định tốt nhất.",
+        "keywords": ["I am convinced that", "by far the best"],
+        "vocab": {}
+      }
+    ]
+  },
+  {
+    "id": "vstep-part3-3",
+    "track": "VSTEP",
+    "level": "C1",
+    "unit": "Unit 3: Topic Development",
+    "title": "Benefits of Online Learning (Mindmap)",
+    "source": "VSTEP Speaking Part 3 Mindmap",
+    "sentences": [
+      {
+        "text": "There is no doubt that / online learning has gained immense popularity / in modern education.",
+        "vi": "Không còn nghi ngờ gì nữa, học trực tuyến đã trở nên cực kỳ phổ biến trong giáo dục hiện đại.",
+        "keywords": ["There is no doubt that", "immense popularity"],
+        "vocab": {
+          "immense": { "ipa": "/ɪˈmens/", "vi": "to lớn, khổng lồ" }
+        }
+      },
+      {
+        "text": "The primary advantage is flexibility, / as learners can access materials / anytime and anywhere.",
+        "vi": "Lợi thế đầu tiên là tính linh hoạt, vì người học có thể truy cập tài liệu mọi lúc mọi nơi.",
+        "keywords": ["primary advantage", "flexibility"],
+        "vocab": {}
+      },
+      {
+        "text": "Moreover, / virtual courses are often more cost-effective / since students save money on commuting.",
+        "vi": "Hơn nữa, các khóa học trực tuyến thường tiết kiệm chi phí hơn vì sinh viên đỡ tiền đi lại.",
+        "keywords": ["Moreover", "cost-effective", "commuting"],
+        "vocab": {
+          "commuting": { "ipa": "/kəˈmjuːtɪŋ/", "vi": "việc đi lại (từ nhà đến trường/chỗ làm)" }
+        }
+      },
+      {
+        "text": "Another point worth mentioning / is the wide variety of digital resources / available at our fingertips.",
+        "vi": "Một điểm đáng nhắc đến nữa là sự đa dạng của nguồn tài nguyên số luôn sẵn có trong tầm tay.",
+        "keywords": ["worth mentioning", "at our fingertips"],
+        "vocab": {}
+      },
+      {
+        "text": "In conclusion, / when combined with self-discipline, / e-learning offers tremendous opportunities / for lifelong growth.",
+        "vi": "Tóm lại, khi kết hợp với tính tự giác, học trực tuyến mang lại cơ hội to lớn để phát triển suốt đời.",
+        "keywords": ["self-discipline", "tremendous opportunities"],
+        "vocab": {
+          "tremendous": { "ipa": "/trəˈmendəs/", "vi": "to lớn, tuyệt vời" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ielts-cam3-s4-backpain",
+    "track": "IELTS",
+    "level": "Band 7.0+",
+    "unit": "Unit 4: Health (Cam 3)",
+    "title": "Listening S4: Chronic Back Pain & Posture",
+    "source": "Trích từ raw_materials: Cambridge IELTS 3 — Test 1, Listening Section 4 Tapescript",
+    "sentences": [
+      {
+        "text": "In fact, / bad backs are one of the most common health problems today, / affecting people in all walks of life.",
+        "vi": "Thực tế, đau lưng là một trong những vấn đề sức khỏe phổ biến nhất hiện nay, ảnh hưởng đến mọi tầng lớp.",
+        "keywords": ["common health problems", "in all walks of life"],
+        "vocab": {
+          "affecting": { "ipa": "/əˈfektɪŋ/", "vi": "ảnh hưởng đến" }
+        }
+      },
+      {
+        "text": "The most recent available figures show / that about a quarter of a million people / are incapacitated with back pain every day.",
+        "vi": "Số liệu gần đây nhất cho thấy khoảng 250.000 người bị mất khả năng sinh hoạt bình thường vì đau lưng mỗi ngày.",
+        "keywords": ["available figures", "incapacitated"],
+        "vocab": {
+          "incapacitated": { "ipa": "/ˌɪnkəˈpæsɪteɪtɪd/", "vi": "mất khả năng hoạt động bình thường" }
+        }
+      },
+      {
+        "text": "Although there are many excellent drugs on the market, / at our clinic we are beginning to realise / the unique benefits of relaxation therapy.",
+        "vi": "Dù có nhiều loại thuốc tốt trên thị trường, tại phòng khám chúng tôi đang nhận ra lợi ích độc đáo của liệu pháp thư giãn.",
+        "keywords": ["unique benefits", "relaxation therapy"],
+        "vocab": {
+          "therapy": { "ipa": "/ˈθerəpi/", "vi": "liệu pháp điều trị" }
+        }
+      },
+      {
+        "text": "In general, / the body is pretty good at self-repair, / but its response to back injury / can be very counter-productive.",
+        "vi": "Nhìn chung cơ thể tự phục hồi khá tốt, nhưng phản ứng của nó với chấn thương lưng lại có thể phản tác dụng.",
+        "keywords": ["self-repair", "counter-productive"],
+        "vocab": {
+          "counter-productive": { "ipa": "/ˌkaʊntəprəˈdʌktɪv/", "vi": "phản tác dụng" }
+        }
+      },
+      {
+        "text": "Studies have shown / that just one hour sitting in a slouched position / can strain ligaments in the back / which can take months to heal.",
+        "vi": "Các nghiên cứu chỉ ra rằng chỉ một giờ ngồi khom lưng có thể làm căng dây chằng lưng và mất nhiều tháng để lành.",
+        "keywords": ["slouched position", "strain ligaments"],
+        "vocab": {
+          "slouched": { "ipa": "/slaʊtʃt/", "vi": "khom lưng, ngồi sai tư thế" },
+          "ligaments": { "ipa": "/ˈlɪɡəmənts/", "vi": "dây chằng" }
+        }
+      },
+      {
+        "text": "It can be useful to get special orthopaedic chairs, / but remember the most important improvement / should be in our posture.",
+        "vi": "Mua ghế chỉnh hình chuyên dụng có thể hữu ích, nhưng hãy nhớ cải thiện quan trọng nhất phải ở tư thế của chính chúng ta.",
+        "keywords": ["orthopaedic chairs", "posture"],
+        "vocab": {
+          "orthopaedic": { "ipa": "/ˌɔːθəˈpiːdɪk/", "vi": "chỉnh hình" },
+          "posture": { "ipa": "/ˈpɒstʃə/", "vi": "tư thế ngồi/đứng" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ielts-cam3-r1-rocket",
+    "track": "IELTS",
+    "level": "Band 7.5+",
+    "unit": "Unit 5: Science (Cam 3)",
+    "title": "Reading P1: The Rocket — From East to West",
+    "source": "Trích từ raw_materials: Cambridge IELTS 3 — Test 1, Reading Passage 1",
+    "sentences": [
+      {
+        "text": "The concept of the rocket / has been around / for well over two thousand years.",
+        "vi": "Khái niệm về tên lửa đã tồn tại hơn hai nghìn năm qua.",
+        "keywords": ["concept", "well over"],
+        "vocab": {
+          "concept": { "ipa": "/ˈkɒnsept/", "vi": "khái niệm" }
+        }
+      },
+      {
+        "text": "The discovery of the reaction principle / represents one of the great milestones / in the history of scientific thought.",
+        "vi": "Việc phát hiện ra nguyên lý phản lực đại diện cho một trong những cột mốc vĩ đại của lịch sử tư tưởng khoa học.",
+        "keywords": ["reaction principle", "great milestones", "scientific thought"],
+        "vocab": {
+          "milestones": { "ipa": "/ˈmaɪlstəʊnz/", "vi": "cột mốc lịch sử" }
+        }
+      },
+      {
+        "text": "Not only did it solve a problem / that had intrigued man for ages, / but it literally opened the door / to exploration of the universe.",
+        "vi": "Nó không chỉ giải quyết bài toán khiến con người tò mò hàng thế kỷ, mà còn thực sự mở cánh cửa khám phá vũ trụ.",
+        "keywords": ["intrigued", "exploration of the universe"],
+        "vocab": {
+          "intrigued": { "ipa": "/ɪnˈtriːɡd/", "vi": "gây tò mò, hấp dẫn" }
+        }
+      },
+      {
+        "text": "An intellectual breakthrough, / brilliant though it may be, / does not automatically ensure / the transition from theory to practice.",
+        "vi": "Một đột phá trí tuệ, dù xuất sắc đến đâu, không tự động đảm bảo quá trình chuyển đổi từ lý thuyết sang thực tiễn.",
+        "keywords": ["intellectual breakthrough", "theory to practice"],
+        "vocab": {
+          "breakthrough": { "ipa": "/ˈbreɪkθruː/", "vi": "bước đột phá" },
+          "transition": { "ipa": "/trænˈzɪʃən/", "vi": "sự chuyển đổi" }
+        }
+      },
+      {
+        "text": "Despite being used sporadically for centuries, / rockets remained a relatively minor artefact / until the twentieth century.",
+        "vi": "Dù được sử dụng rải rác trong nhiều thế kỷ, tên lửa vẫn chỉ là một tạo tác tương đối nhỏ cho đến thế kỷ 20.",
+        "keywords": ["sporadically", "minor artefact"],
+        "vocab": {
+          "sporadically": { "ipa": "/spəˈrædɪkli/", "vi": "một cách rải rác, không thường xuyên" },
+          "artefact": { "ipa": "/ˈɑːtɪfækt/", "vi": "tạo tác, vật do con người tạo ra" }
+        }
+      },
+      {
+        "text": "The invention of rockets / is linked inextricably / with the invention of black powder.",
+        "vi": "Sự ra đời của tên lửa gắn liền không thể tách rời với phát minh thuốc súng đen.",
+        "keywords": ["linked inextricably", "black powder"],
+        "vocab": {
+          "inextricably": { "ipa": "/ˌɪnɪkˈstrɪkəbli/", "vi": "không thể tách rời" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vstep-pdf-sports-4",
+    "track": "VSTEP",
+    "level": "B2",
+    "unit": "Unit 4: Sports (PDF VSTEP)",
+    "title": "Part 1: Sports & Keeping Fit",
+    "source": "Trích từ raw_materials: Từ vựng VSTEP theo chủ đề.pdf (Trang 11)",
+    "sentences": [
+      {
+        "text": "Absolutely yes, / I am greatly fascinated by / all sorts of sports, / including badminton and swimming.",
+        "vi": "Chắc chắn là có rồi, tôi thực sự đam mê đủ mọi môn thể thao, bao gồm cầu lông và bơi lội.",
+        "keywords": ["greatly fascinated by", "all sorts of"],
+        "vocab": {
+          "fascinated": { "ipa": "/ˈfæsɪneɪtɪd/", "vi": "say mê, bị cuốn hút" }
+        }
+      },
+      {
+        "text": "Occasionally, / I play basketball with my classmates / on the campus court / after finishing our lectures.",
+        "vi": "Thỉnh thoảng tôi chơi bóng rổ với bạn cùng lớp ở sân trường sau khi kết thúc các tiết học.",
+        "keywords": ["Occasionally", "campus court"],
+        "vocab": {
+          "occasionally": { "ipa": "/əˈkeɪʒənəli/", "vi": "thỉnh thoảng" }
+        }
+      },
+      {
+        "text": "I find playing sport / beneficial in a variety of ways, / especially for releasing study burdens / and easing tiredness.",
+        "vi": "Tôi thấy chơi thể thao có lợi theo nhiều cách, đặc biệt là giải tỏa áp lực học tập và giảm mệt mỏi.",
+        "keywords": ["beneficial", "study burdens", "easing tiredness"],
+        "vocab": {
+          "beneficial": { "ipa": "/ˌbenɪˈfɪʃəl/", "vi": "có ích, mang lại lợi ích" },
+          "burdens": { "ipa": "/ˈbɜːdənz/", "vi": "gánh nặng, áp lực" }
+        }
+      },
+      {
+        "text": "Regular exercise not only helps me / keep in good shape, / but also strengthens teamwork spirit / and co-operation skills.",
+        "vi": "Tập thể dục đều đặn không chỉ giúp tôi giữ dáng mà còn tăng cường tinh thần đồng đội và kỹ năng hợp tác.",
+        "keywords": ["keep in good shape", "teamwork spirit", "co-operation skills"],
+        "vocab": {
+          "strengthens": { "ipa": "/ˈstreŋθənz/", "vi": "củng cố, tăng cường" }
+        }
+      },
+      {
+        "text": "More importantly, / it gives me a great chance / to socialise with my peers / and maintain a healthy sense of competition.",
+        "vi": "Quan trọng hơn, nó cho tôi cơ hội tuyệt vời để giao lưu với bạn đồng trang lứa và duy trì tinh thần thi đua lành mạnh.",
+        "keywords": ["socialise with my peers", "sense of competition"],
+        "vocab": {
+          "socialise": { "ipa": "/ˈsəʊʃəlaɪz/", "vi": "giao lưu, hòa nhập" },
+          "peers": { "ipa": "/pɪəz/", "vi": "bạn đồng trang lứa" }
+        }
+      }
+    ]
+  },
+  {
+    "id": "vstep-pdf-reading-5",
+    "track": "VSTEP",
+    "level": "C1",
+    "unit": "Unit 5: Reading (PDF VSTEP)",
+    "title": "Part 1 & 3: Reading Habits & Broadening Horizons",
+    "source": "Trích từ raw_materials: Từ vựng VSTEP theo chủ đề.pdf (Trang 12)",
+    "sentences": [
+      {
+        "text": "Reading, essentially, / is an indispensable part of my daily life, / whether it is novels, magazines, or academic textbooks.",
+        "vi": "Về cơ bản, đọc sách là một phần không thể thiếu trong đời sống hàng ngày của tôi, dù là tiểu thuyết, tạp chí hay giáo trình.",
+        "keywords": ["essentially", "indispensable part"],
+        "vocab": {
+          "essentially": { "ipa": "/ɪˈsenʃəli/", "vi": "về cơ bản" },
+          "indispensable": { "ipa": "/ˌɪndɪˈspensəbəl/", "vi": "không thể thiếu" }
+        }
+      },
+      {
+        "text": "Whenever I am on a long coach journey, / reading is what I usually do / to kill time productively.",
+        "vi": "Mỗi khi đi xe khách đường dài, đọc sách là việc tôi thường làm để giết thời gian một cách hiệu quả.",
+        "keywords": ["kill time productively"],
+        "vocab": {
+          "productively": { "ipa": "/prəˈdʌktɪvli/", "vi": "một cách năng suất, hiệu quả" }
+        }
+      },
+      {
+        "text": "First of all, / books allow me to broaden my horizons / and enrich my knowledge / about cultures around the world.",
+        "vi": "Trước hết, sách cho phép tôi mở rộng tầm nhìn và làm giàu kiến thức về các nền văn hóa trên thế giới.",
+        "keywords": ["broaden my horizons", "enrich my knowledge"],
+        "vocab": {
+          "horizons": { "ipa": "/həˈraɪzənz/", "vi": "tầm nhìn, chân trời hiểu biết" },
+          "enrich": { "ipa": "/ɪnˈrɪtʃ/", "vi": "làm giàu thêm" }
+        }
+      },
+      {
+        "text": "Moreover, / keeping up with the latest news / helps me cultivate critical / and analytical thinking.",
+        "vi": "Hơn nữa, cập nhật tin tức mới nhất giúp tôi rèn luyện tư duy phản biện và phân tích.",
+        "keywords": ["keeping up with", "cultivate", "analytical thinking"],
+        "vocab": {
+          "cultivate": { "ipa": "/ˈkʌltɪveɪt/", "vi": "trau dồi, rèn luyện" },
+          "analytical": { "ipa": "/ˌænəˈlɪtɪkəl/", "vi": "có tính phân tích" }
+        }
+      },
+      {
+        "text": "All in all, / a good book can truly enlighten our minds / and add a sense of joy / to our hectic routine.",
+        "vi": "Tóm lại, một cuốn sách hay thực sự có thể khai sáng tâm trí và thêm niềm vui vào nhịp sống bận rộn của chúng ta.",
+        "keywords": ["enlighten our minds", "hectic routine"],
+        "vocab": {
+          "enlighten": { "ipa": "/ɪnˈlaɪtən/", "vi": "khai sáng, mở mang đầu óc" }
+        }
+      }
+    ]
+  }
+]
